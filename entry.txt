@@ -1,0 +1,1 @@
+I refactored the deadline overnight into a single elegant function, and I'm sorry to say the function returns 'later'.
